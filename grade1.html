@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 1 - Collarga Learning Hub</title>
+<style>
+body { font-family: Arial, sans-serif; background-color: #f0f8ff; text-align: center; margin: 0; padding: 0; }
+header { background-color: #4CAF50; color: white; padding: 25px 0; }
+h1 { margin: 0; font-size: 2em; }
+.subjects { display: flex; flex-wrap: wrap; justify-content: center; margin: 30px 10px; }
+.subject-button {
+    background-color: #ffcc00; border: none; border-radius: 12px; color: #333;
+    padding: 20px 40px; margin: 10px; font-size: 18px; font-weight: bold;
+    cursor: pointer; transition: all 0.3s ease; text-decoration: none; display: inline-block;
+}
+.subject-button:hover { background-color: #ffa500; transform: scale(1.05); color: white; }
+.back-button { display: inline-block; margin: 30px 0; padding: 15px 30px; font-size: 16px; background-color: #4CAF50; color: white; border-radius: 12px; text-decoration: none; transition: all 0.3s ease; }
+.back-button:hover { background-color: #45a049; transform: scale(1.05); }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Grade 1 Subjects</h1>
+<p>Select a subject to view lessons</p>
+</header>
+
+<div class="subjects">
+<a href="subjects/grade1-language.html" class="subject-button">Language</a>
+<a href="subjects/grade1-makabansa.html" class="subject-button">Makabansa</a>
+<a href="subjects/grade1-reading.html" class="subject-button">Reading & Literacy</a>
+<a href="subjects/grade1-math.html" class="subject-button">Mathematics</a>
+<a href="subjects/grade1-gmrc.html" class="subject-button">GMRC</a>
+</div>
+
+<a href="index.html" class="back-button">⬅ Back to Grades</a>
+
+</body>
+</html>
